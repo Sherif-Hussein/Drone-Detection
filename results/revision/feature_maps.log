@@ -1,0 +1,85 @@
+targets 134
+separate {'contrast': 1.342, 'channels': 0.156, 'score': 0.678}
+shared_enlarged {'contrast': 1.281, 'channels': 0.109, 'score': 0.597}
+shared_padded {'contrast': 1.238, 'channels': 0.188, 'score': 0.425}
+{
+ "separate": {
+  "contrast": {
+   "median": 1.3416403532028198,
+   "mean": 1.3528046759206858,
+   "frac_detected_0.25": null
+  },
+  "channels": {
+   "median": 0.15625,
+   "mean": 0.14855410447761194,
+   "frac_detected_0.25": null
+  },
+  "score": {
+   "median": 0.6778588891029358,
+   "mean": 0.5588675769351756,
+   "frac_detected_0.25": 0.835820895522388
+  }
+ },
+ "shared_enlarged": {
+  "contrast": {
+   "median": 1.2813605666160583,
+   "mean": 1.2884526715349796,
+   "frac_detected_0.25": null
+  },
+  "channels": {
+   "median": 0.109375,
+   "mean": 0.11112406716417911,
+   "frac_detected_0.25": null
+  },
+  "score": {
+   "median": 0.5971539616584778,
+   "mean": 0.4232061092408179,
+   "frac_detected_0.25": 0.6567164179104478
+  },
+  "paired_vs_separate": {
+   "contrast": {
+    "median_ratio_or_diff": -0.0625879168510437,
+    "share_lower": 0.7985074626865671
+   },
+   "channels": {
+    "median_ratio_or_diff": -0.03125,
+    "share_lower": 0.7164179104477612
+   },
+   "score": {
+    "median_ratio_or_diff": -0.005980849266052246,
+    "share_lower": 0.5671641791044776
+   }
+  }
+ },
+ "shared_padded": {
+  "contrast": {
+   "median": 1.2383955717086792,
+   "mean": 1.2462164999833747,
+   "frac_detected_0.25": null
+  },
+  "channels": {
+   "median": 0.1875,
+   "mean": 0.18038712686567165,
+   "frac_detected_0.25": null
+  },
+  "score": {
+   "median": 0.424949511885643,
+   "mean": 0.36326704371664953,
+   "frac_detected_0.25": 0.5895522388059702
+  },
+  "paired_vs_separate": {
+   "contrast": {
+    "median_ratio_or_diff": -0.099956214427948,
+    "share_lower": 0.9776119402985075
+   },
+   "channels": {
+    "median_ratio_or_diff": 0.03125,
+    "share_lower": 0.23880597014925373
+   },
+   "score": {
+    "median_ratio_or_diff": -0.08286380767822266,
+    "share_lower": 0.7014925373134329
+   }
+  }
+ }
+}

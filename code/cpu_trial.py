@@ -17,6 +17,8 @@ def main():
     ap.add_argument("--model", default="yolo11n.pt"); ap.add_argument("--epochs", type=int, default=30)
     ap.add_argument("--hours", type=float, default=10.0); ap.add_argument("--imgsz", type=int, default=640)
     ap.add_argument("--batch", type=int, default=16); ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--save_period", type=int, default=-1, help="keep a checkpoint every N epochs (convergence curves)")
     a = ap.parse_args()
     import torch
     from ultralytics import YOLO
@@ -29,7 +31,7 @@ def main():
     t0 = time.time()
     m = YOLO(a.model)
     m.train(data=data, imgsz=a.imgsz, epochs=a.epochs, time=a.hours, device="cpu", batch=a.batch, workers=a.workers,
-            seed=0, deterministic=True, patience=10, project=a.out, name="train", exist_ok=True, plots=False, verbose=False)
+            seed=a.seed, deterministic=True, patience=10, save_period=a.save_period, project=a.out, name="train", exist_ok=True, plots=False, verbose=False)
     train_h = (time.time() - t0) / 3600
     csv = os.path.join(a.out, "train", "results.csv")
     rows = open(csv).read().strip().splitlines() if os.path.exists(csv) else []
@@ -42,7 +44,7 @@ def main():
     dets = P.infer(m, paths, a.imgsz, device="cpu", batch=8)
     infer_ms = (time.time() - t1) / len(paths) * 1000
     s = suite(dets, gt["IR"], keys)
-    res = {"model": a.model, "imgsz": a.imgsz, "cpu_threads": os.cpu_count(), "epochs_done": epochs_done,
+    res = {"model": a.model, "seed": a.seed, "imgsz": a.imgsz, "cpu_threads": os.cpu_count(), "epochs_done": epochs_done,
            "train_hours": train_h, "hours_per_epoch": train_h / max(epochs_done, 1),
            "test_AP50": float(s["AP50"]), "test_AP50_95": float(s.get("AP50_95", np.nan)), "test_AP75": float(s.get("AP75", np.nan)),
            "infer_ms_per_frame_cpu_batch8": infer_ms, "n_test_frames": len(keys),

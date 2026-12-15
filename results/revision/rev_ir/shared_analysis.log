@@ -1,0 +1,236 @@
+joint_n960_s0 1 {'backbone': 0.257, 'neck': 0.773, 'head': 0.893}
+joint_n960_s0 2 {'backbone': 0.421, 'neck': 0.254, 'head': 0.371}
+joint_n960_s0 3 {'backbone': 0.468, 'neck': 0.529, 'head': 0.463}
+joint_n960_s0 4 {'backbone': 0.635, 'neck': 0.844, 'head': 0.725}
+joint_n960_s0 5 {'backbone': 0.688, 'neck': 0.612, 'head': 0.664}
+joint_n960_s0 6 {'backbone': 0.091, 'neck': 0.023, 'head': 0.358}
+joint_n960_s0 7 {'backbone': 0.029, 'neck': 0.222, 'head': 0.293}
+joint_n960_s0 8 {'backbone': 0.495, 'neck': 0.566, 'head': 0.521}
+joint_n960_s0 9 {'backbone': 0.31, 'neck': 0.079, 'head': 0.319}
+joint_n960_s0 10 {'backbone': 0.068, 'neck': 0.207, 'head': 0.388}
+joint_n960_s0 11 {'backbone': 0.1, 'neck': -0.096, 'head': 0.357}
+joint_n960_s0 12 {'backbone': -0.107, 'neck': 0.014, 'head': 0.141}
+joint_n960_s0 13 {'backbone': -0.009, 'neck': -0.2, 'head': 0.103}
+joint_n960_s0 14 {'backbone': 0.364, 'neck': 0.527, 'head': 0.386}
+joint_n960_s0 15 {'backbone': 0.357, 'neck': 0.45, 'head': 0.181}
+joint_n960_s0 16 {'backbone': 0.341, 'neck': 0.39, 'head': 0.396}
+joint_n960_s0 17 {'backbone': 0.194, 'neck': -0.011, 'head': 0.184}
+joint_n960_s0 18 {'backbone': -0.02, 'neck': 0.165, 'head': 0.038}
+joint_n960_s0 19 {'backbone': 0.526, 'neck': 0.457, 'head': 0.424}
+joint_n960_s0 20 {'backbone': 0.294, 'neck': 0.427, 'head': 0.263}
+joint_n960_s0 21 {'backbone': 0.092, 'neck': 0.207, 'head': 0.121}
+joint_n960_s0 22 {'backbone': 0.186, 'neck': 0.05, 'head': 0.007}
+joint_n960_s0 23 {'backbone': 0.142, 'neck': 0.092, 'head': 0.001}
+joint_n960_s0 24 {'backbone': 0.255, 'neck': 0.094, 'head': 0.048}
+joint_n960_s0 25 {'backbone': -0.002, 'neck': -0.166, 'head': -0.013}
+joint_n960_s0 26 {'backbone': -0.009, 'neck': 0.003, 'head': 0.199}
+joint_n960_s0 27 {'backbone': 0.152, 'neck': 0.21, 'head': 0.166}
+joint_n960_s0 28 {'backbone': -0.03, 'neck': -0.203, 'head': 0.01}
+joint_n960_s0 29 {'backbone': 0.131, 'neck': 0.102, 'head': 0.169}
+joint_n960_s0 30 {'backbone': 0.171, 'neck': 0.24, 'head': 0.201}
+joint_n960_s1 1 {'backbone': -0.11, 'neck': 0.524, 'head': 0.675}
+joint_n960_s1 2 {'backbone': 0.913, 'neck': 0.97, 'head': 0.927}
+joint_n960_s1 3 {'backbone': 0.643, 'neck': 0.537, 'head': 0.59}
+joint_n960_s1 4 {'backbone': 0.58, 'neck': 0.6, 'head': 0.587}
+joint_n960_s1 5 {'backbone': 0.469, 'neck': 0.514, 'head': 0.478}
+joint_n960_s1 6 {'backbone': 0.049, 'neck': -0.102, 'head': 0.472}
+joint_n960_s1 7 {'backbone': 0.583, 'neck': 0.549, 'head': 0.479}
+joint_n960_s1 8 {'backbone': 0.037, 'neck': 0.4, 'head': 0.351}
+joint_n960_s1 9 {'backbone': 0.172, 'neck': 0.637, 'head': 0.568}
+joint_n960_s1 10 {'backbone': 0.5, 'neck': 0.629, 'head': 0.379}
+joint_n960_s1 11 {'backbone': -0.037, 'neck': 0.296, 'head': 0.357}
+joint_n960_s1 12 {'backbone': 0.151, 'neck': 0.605, 'head': 0.536}
+joint_n960_s1 13 {'backbone': 0.08, 'neck': 0.028, 'head': 0.244}
+joint_n960_s1 14 {'backbone': -0.402, 'neck': -0.073, 'head': 0.064}
+joint_n960_s1 15 {'backbone': 0.402, 'neck': 0.586, 'head': 0.459}
+joint_n960_s1 16 {'backbone': -0.007, 'neck': 0.217, 'head': 0.045}
+joint_n960_s1 17 {'backbone': 0.168, 'neck': 0.294, 'head': 0.277}
+joint_n960_s1 18 {'backbone': 0.185, 'neck': -0.017, 'head': -0.074}
+joint_n960_s1 19 {'backbone': 0.073, 'neck': 0.203, 'head': 0.091}
+joint_n960_s1 20 {'backbone': -0.187, 'neck': 0.004, 'head': -0.115}
+joint_n960_s1 21 {'backbone': -0.212, 'neck': -0.175, 'head': 0.003}
+joint_n960_s1 22 {'backbone': 0.41, 'neck': 0.302, 'head': 0.191}
+joint_n960_s1 23 {'backbone': 0.51, 'neck': 0.212, 'head': 0.166}
+joint_n960_s1 24 {'backbone': 0.443, 'neck': 0.194, 'head': 0.182}
+joint_n960_s1 25 {'backbone': 0.458, 'neck': 0.136, 'head': 0.2}
+joint_n960_s1 26 {'backbone': 0.375, 'neck': 0.029, 'head': 0.214}
+joint_n960_s1 27 {'backbone': 0.208, 'neck': 0.206, 'head': 0.143}
+joint_n960_s1 28 {'backbone': 0.235, 'neck': 0.239, 'head': 0.161}
+joint_n960_s1 29 {'backbone': 0.462, 'neck': -0.042, 'head': 0.104}
+joint_n960_s1 30 {'backbone': 0.522, 'neck': 0.148, 'head': 0.181}
+joint_n960_s2 1 {'backbone': 0.352, 'neck': 0.652, 'head': 0.856}
+joint_n960_s2 2 {'backbone': -0.499, 'neck': 0.028, 'head': 0.245}
+joint_n960_s2 3 {'backbone': 0.529, 'neck': 0.656, 'head': 0.274}
+joint_n960_s2 4 {'backbone': 0.482, 'neck': 0.423, 'head': 0.64}
+joint_n960_s2 5 {'backbone': 0.803, 'neck': 0.629, 'head': 0.542}
+joint_n960_s2 6 {'backbone': 0.633, 'neck': 0.302, 'head': 0.191}
+joint_n960_s2 7 {'backbone': 0.024, 'neck': 0.127, 'head': 0.199}
+joint_n960_s2 8 {'backbone': 0.144, 'neck': 0.526, 'head': 0.412}
+joint_n960_s2 9 {'backbone': -0.196, 'neck': 0.056, 'head': 0.245}
+joint_n960_s2 10 {'backbone': 0.192, 'neck': 0.199, 'head': 0.162}
+joint_n960_s2 11 {'backbone': 0.183, 'neck': 0.373, 'head': 0.155}
+joint_n960_s2 12 {'backbone': 0.371, 'neck': 0.531, 'head': 0.456}
+joint_n960_s2 13 {'backbone': 0.284, 'neck': 0.38, 'head': 0.101}
+joint_n960_s2 14 {'backbone': 0.164, 'neck': 0.32, 'head': 0.244}
+joint_n960_s2 15 {'backbone': 0.471, 'neck': -0.233, 'head': 0.098}
+joint_n960_s2 16 {'backbone': 0.119, 'neck': 0.284, 'head': 0.106}
+joint_n960_s2 17 {'backbone': 0.248, 'neck': 0.219, 'head': 0.031}
+joint_n960_s2 18 {'backbone': 0.275, 'neck': 0.133, 'head': 0.255}
+joint_n960_s2 19 {'backbone': 0.403, 'neck': 0.262, 'head': 0.172}
+joint_n960_s2 20 {'backbone': -0.114, 'neck': 0.037, 'head': 0.115}
+joint_n960_s2 21 {'backbone': 0.034, 'neck': -0.035, 'head': -0.009}
+joint_n960_s2 22 {'backbone': 0.269, 'neck': -0.008, 'head': 0.135}
+joint_n960_s2 23 {'backbone': 0.163, 'neck': 0.445, 'head': 0.205}
+joint_n960_s2 24 {'backbone': 0.102, 'neck': 0.063, 'head': 0.099}
+joint_n960_s2 25 {'backbone': 0.16, 'neck': 0.118, 'head': 0.1}
+joint_n960_s2 26 {'backbone': 0.018, 'neck': 0.149, 'head': 0.154}
+joint_n960_s2 27 {'backbone': -0.018, 'neck': 0.151, 'head': 0.263}
+joint_n960_s2 28 {'backbone': 0.023, 'neck': 0.203, 'head': 0.15}
+joint_n960_s2 29 {'backbone': 0.02, 'neck': 0.267, 'head': 0.134}
+joint_n960_s2 30 {'backbone': -0.08, 'neck': 0.226, 'head': 0.106}
+jointpad_n960_s0 1 {'backbone': 0.513, 'neck': 0.97, 'head': 0.993}
+jointpad_n960_s0 2 {'backbone': 0.383, 'neck': 0.767, 'head': 0.753}
+jointpad_n960_s0 3 {'backbone': 0.97, 'neck': 0.82, 'head': 0.942}
+jointpad_n960_s0 4 {'backbone': 0.638, 'neck': 0.656, 'head': 0.608}
+jointpad_n960_s0 5 {'backbone': 0.703, 'neck': 0.768, 'head': 0.864}
+jointpad_n960_s0 6 {'backbone': -0.333, 'neck': -0.372, 'head': -0.236}
+jointpad_n960_s0 7 {'backbone': 0.096, 'neck': 0.594, 'head': 0.712}
+jointpad_n960_s0 8 {'backbone': -0.002, 'neck': 0.514, 'head': 0.712}
+jointpad_n960_s0 9 {'backbone': 0.256, 'neck': 0.702, 'head': 0.41}
+jointpad_n960_s0 10 {'backbone': 0.187, 'neck': 0.402, 'head': 0.492}
+jointpad_n960_s0 11 {'backbone': 0.859, 'neck': 0.572, 'head': 0.56}
+jointpad_n960_s0 12 {'backbone': 0.843, 'neck': 0.509, 'head': 0.707}
+jointpad_n960_s0 13 {'backbone': 0.488, 'neck': 0.751, 'head': 0.794}
+jointpad_n960_s0 14 {'backbone': 0.151, 'neck': 0.234, 'head': 0.385}
+jointpad_n960_s0 15 {'backbone': 0.354, 'neck': 0.576, 'head': 0.636}
+jointpad_n960_s0 16 {'backbone': 0.127, 'neck': 0.217, 'head': 0.336}
+jointpad_n960_s0 17 {'backbone': -0.428, 'neck': 0.244, 'head': 0.167}
+jointpad_n960_s0 18 {'backbone': -0.094, 'neck': 0.014, 'head': 0.272}
+jointpad_n960_s0 19 {'backbone': 0.135, 'neck': 0.069, 'head': 0.094}
+jointpad_n960_s0 20 {'backbone': 0.334, 'neck': 0.475, 'head': 0.432}
+jointpad_n960_s0 21 {'backbone': 0.22, 'neck': -0.106, 'head': 0.079}
+jointpad_n960_s0 22 {'backbone': 0.192, 'neck': -0.505, 'head': -0.264}
+jointpad_n960_s0 23 {'backbone': -0.028, 'neck': 0.298, 'head': -0.033}
+jointpad_n960_s0 24 {'backbone': -0.013, 'neck': -0.082, 'head': -0.128}
+jointpad_n960_s0 25 {'backbone': 0.114, 'neck': -0.153, 'head': -0.158}
+jointpad_n960_s0 26 {'backbone': -0.08, 'neck': -0.133, 'head': -0.065}
+jointpad_n960_s0 27 {'backbone': -0.031, 'neck': 0.124, 'head': -0.102}
+jointpad_n960_s0 28 {'backbone': 0.026, 'neck': 0.008, 'head': -0.066}
+jointpad_n960_s0 29 {'backbone': 0.289, 'neck': 0.313, 'head': 0.042}
+jointpad_n960_s0 30 {'backbone': 0.361, 'neck': 0.391, 'head': 0.083}
+jointpad_n960_s1 1 {'backbone': 0.521, 'neck': 0.6, 'head': 0.558}
+jointpad_n960_s1 2 {'backbone': 0.241, 'neck': 0.371, 'head': 0.777}
+jointpad_n960_s1 3 {'backbone': 0.309, 'neck': 0.599, 'head': 0.577}
+jointpad_n960_s1 4 {'backbone': 0.261, 'neck': 0.458, 'head': 0.481}
+jointpad_n960_s1 5 {'backbone': 0.02, 'neck': 0.456, 'head': 0.557}
+jointpad_n960_s1 6 {'backbone': -0.254, 'neck': -0.057, 'head': 0.111}
+jointpad_n960_s1 7 {'backbone': 0.551, 'neck': 0.276, 'head': 0.149}
+jointpad_n960_s1 8 {'backbone': -0.002, 'neck': 0.091, 'head': 0.066}
+jointpad_n960_s1 9 {'backbone': 0.084, 'neck': 0.246, 'head': 0.104}
+jointpad_n960_s1 10 {'backbone': 0.346, 'neck': 0.391, 'head': 0.493}
+jointpad_n960_s1 11 {'backbone': 0.342, 'neck': 0.614, 'head': 0.558}
+jointpad_n960_s1 12 {'backbone': 0.292, 'neck': 0.481, 'head': 0.263}
+jointpad_n960_s1 13 {'backbone': 0.604, 'neck': -0.101, 'head': -0.035}
+jointpad_n960_s1 14 {'backbone': 0.88, 'neck': 0.538, 'head': 0.468}
+jointpad_n960_s1 15 {'backbone': 0.517, 'neck': 0.517, 'head': 0.39}
+jointpad_n960_s1 16 {'backbone': 0.027, 'neck': 0.059, 'head': 0.185}
+jointpad_n960_s1 17 {'backbone': 0.499, 'neck': 0.335, 'head': 0.274}
+jointpad_n960_s1 18 {'backbone': 0.188, 'neck': 0.141, 'head': 0.195}
+jointpad_n960_s1 19 {'backbone': 0.172, 'neck': 0.012, 'head': -0.26}
+jointpad_n960_s1 20 {'backbone': 0.286, 'neck': 0.321, 'head': -0.055}
+jointpad_n960_s1 21 {'backbone': 0.034, 'neck': 0.006, 'head': -0.095}
+jointpad_n960_s1 22 {'backbone': 0.214, 'neck': 0.026, 'head': 0.1}
+jointpad_n960_s1 23 {'backbone': 0.119, 'neck': 0.407, 'head': 0.129}
+jointpad_n960_s1 24 {'backbone': 0.351, 'neck': 0.124, 'head': -0.031}
+jointpad_n960_s1 25 {'backbone': 0.141, 'neck': -0.095, 'head': -0.016}
+jointpad_n960_s1 26 {'backbone': 0.222, 'neck': 0.046, 'head': 0.024}
+jointpad_n960_s1 27 {'backbone': 0.111, 'neck': 0.09, 'head': -0.026}
+jointpad_n960_s1 28 {'backbone': 0.246, 'neck': 0.442, 'head': 0.273}
+jointpad_n960_s1 29 {'backbone': 0.329, 'neck': 0.064, 'head': -0.068}
+jointpad_n960_s1 30 {'backbone': 0.176, 'neck': 0.092, 'head': -0.071}
+jointpad_n960_s2 1 {'backbone': -0.009, 'neck': 0.12, 'head': 0.649}
+jointpad_n960_s2 2 {'backbone': 0.597, 'neck': 0.599, 'head': 0.733}
+jointpad_n960_s2 3 {'backbone': 0.765, 'neck': 0.87, 'head': 0.967}
+jointpad_n960_s2 4 {'backbone': 0.576, 'neck': 0.612, 'head': 0.713}
+jointpad_n960_s2 5 {'backbone': 0.394, 'neck': 0.737, 'head': 0.63}
+jointpad_n960_s2 6 {'backbone': -0.631, 'neck': 0.272, 'head': 0.266}
+jointpad_n960_s2 7 {'backbone': 0.575, 'neck': 0.817, 'head': 0.807}
+jointpad_n960_s2 8 {'backbone': 0.613, 'neck': 0.523, 'head': 0.621}
+jointpad_n960_s2 9 {'backbone': 0.315, 'neck': 0.132, 'head': 0.034}
+jointpad_n960_s2 10 {'backbone': 0.137, 'neck': -0.025, 'head': 0.577}
+jointpad_n960_s2 11 {'backbone': 0.939, 'neck': 0.749, 'head': 0.722}
+jointpad_n960_s2 12 {'backbone': 0.407, 'neck': 0.485, 'head': 0.501}
+jointpad_n960_s2 13 {'backbone': -0.346, 'neck': -0.282, 'head': -0.066}
+jointpad_n960_s2 14 {'backbone': 0.355, 'neck': 0.321, 'head': 0.421}
+jointpad_n960_s2 15 {'backbone': 0.134, 'neck': -0.058, 'head': -0.151}
+jointpad_n960_s2 16 {'backbone': -0.058, 'neck': 0.01, 'head': 0.193}
+jointpad_n960_s2 17 {'backbone': 0.022, 'neck': -0.001, 'head': 0.004}
+jointpad_n960_s2 18 {'backbone': 0.579, 'neck': 0.239, 'head': 0.084}
+jointpad_n960_s2 19 {'backbone': -0.031, 'neck': 0.144, 'head': 0.462}
+jointpad_n960_s2 20 {'backbone': 0.263, 'neck': 0.346, 'head': 0.424}
+jointpad_n960_s2 21 {'backbone': 0.313, 'neck': 0.099, 'head': 0.035}
+jointpad_n960_s2 22 {'backbone': 0.646, 'neck': 0.538, 'head': 0.39}
+jointpad_n960_s2 23 {'backbone': 0.254, 'neck': 0.325, 'head': 0.243}
+jointpad_n960_s2 24 {'backbone': 0.242, 'neck': 0.09, 'head': -0.009}
+jointpad_n960_s2 25 {'backbone': 0.133, 'neck': -0.037, 'head': -0.19}
+jointpad_n960_s2 26 {'backbone': 0.134, 'neck': 0.292, 'head': 0.19}
+jointpad_n960_s2 27 {'backbone': 0.278, 'neck': 0.308, 'head': 0.288}
+jointpad_n960_s2 28 {'backbone': 0.1, 'neck': -0.054, 'head': -0.154}
+jointpad_n960_s2 29 {'backbone': 0.099, 'neck': 0.275, 'head': 0.138}
+jointpad_n960_s2 30 {'backbone': 0.184, 'neck': 0.151, 'head': -0.053}
+ir_nP2_640_s1_best IR original 0.892
+ir_nP2_640_s1_best IR adabn_IR 0.8741
+ir_nP2_640_s1_best RGB original 0.5887
+ir_nP2_640_s1_best RGB adabn_RGB 0.342
+ir_nP2_640_s1_last IR original 0.8912
+ir_nP2_640_s1_last IR adabn_IR 0.8679
+ir_nP2_640_s1_last RGB original 0.5717
+ir_nP2_640_s1_last RGB adabn_RGB 0.3184
+joint_n960_s0_best IR original 0.8787
+joint_n960_s0_best IR adabn_IR 0.7704
+joint_n960_s0_best RGB original 0.9527
+joint_n960_s0_best RGB adabn_RGB 0.8203
+joint_n960_s0_last IR original 0.8792
+joint_n960_s0_last IR adabn_IR 0.7706
+joint_n960_s0_last RGB original 0.9526
+joint_n960_s0_last RGB adabn_RGB 0.8307
+joint_n960_s1_best IR original 0.8833
+joint_n960_s1_best IR adabn_IR 0.7675
+joint_n960_s1_best RGB original 0.9452
+joint_n960_s1_best RGB adabn_RGB 0.8929
+joint_n960_s1_last IR original 0.8833
+joint_n960_s1_last IR adabn_IR 0.7675
+joint_n960_s1_last RGB original 0.9452
+joint_n960_s1_last RGB adabn_RGB 0.8929
+joint_n960_s2_best IR original 0.8764
+joint_n960_s2_best IR adabn_IR 0.7465
+joint_n960_s2_best RGB original 0.9455
+joint_n960_s2_best RGB adabn_RGB 0.7366
+joint_n960_s2_last IR original 0.8764
+joint_n960_s2_last IR adabn_IR 0.7465
+joint_n960_s2_last RGB original 0.9455
+joint_n960_s2_last RGB adabn_RGB 0.7366
+jointpad_n960_s0_best IR original 0.8494
+jointpad_n960_s0_best IR adabn_IR 0.8056
+jointpad_n960_s0_best RGB original 0.9442
+jointpad_n960_s0_best RGB adabn_RGB 0.8998
+jointpad_n960_s0_last IR original 0.8475
+jointpad_n960_s0_last IR adabn_IR 0.8002
+jointpad_n960_s0_last RGB original 0.9442
+jointpad_n960_s0_last RGB adabn_RGB 0.9022
+jointpad_n960_s1_best IR original 0.8589
+jointpad_n960_s1_best IR adabn_IR 0.8135
+jointpad_n960_s1_best RGB original 0.9355
+jointpad_n960_s1_best RGB adabn_RGB 0.8663
+jointpad_n960_s1_last IR original 0.8666
+jointpad_n960_s1_last IR adabn_IR 0.8146
+jointpad_n960_s1_last RGB original 0.9426
+jointpad_n960_s1_last RGB adabn_RGB 0.8667
+jointpad_n960_s2_best IR original 0.879
+jointpad_n960_s2_best IR adabn_IR 0.8089
+jointpad_n960_s2_best RGB original 0.9351
+jointpad_n960_s2_best RGB adabn_RGB 0.8369
+jointpad_n960_s2_last IR original 0.879
+jointpad_n960_s2_last IR adabn_IR 0.8115
+jointpad_n960_s2_last RGB original 0.9355
+jointpad_n960_s2_last RGB adabn_RGB 0.8361

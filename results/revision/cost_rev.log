@@ -1,0 +1,56 @@
+A round 0 {'ir_n640/ort': 48.0, 'ir_n640/ov': 46.6, 'ir_nP2_640/ort': 100.8, 'ir_nP2_640/ov': 122.2, 'ir_s640/ort': 136.6, 'ir_s640/ov': 206.4, 'ir_sP2_640/ort': 292.5, 'ir_sP2_640/ov': 325.4, 'rgb_n960/ort': 76.0, 'rgb_n960/ov': 107.2, 'rgb_nP2_960/ort': 238.4, 'rgb_nP2_960/ov': 116.9, 'rgb_s960/ort': 299.2, 'rgb_s960/ov': 345.5, 'rgb_sP2_960/ort': 479.9, 'rgb_sP2_960/ov': 460.8, 'rgb_n1280/ort': 152.9, 'rgb_n1280/ov': 217.5, 'rgb_s1280/ort': 498.9, 'rgb_s1280/ov': 606.1, 'ir_n320/ort': 12.9, 'ir_n320/ov': 21.7, 'rgb_n320/ort': 13.8, 'rgb_n320/ov': 14.2, 'ir_v5s320/ort': 30.5, 'ir_v5s320/ov': 53.4, 'rgb_v5s320/ort': 36.7, 'rgb_v5s320/ov': 41.9}
+A round 1 {'ir_n640/ort': 69.9, 'ir_n640/ov': 71.9, 'ir_nP2_640/ort': 138.8, 'ir_nP2_640/ov': 121.6, 'ir_s640/ort': 193.7, 'ir_s640/ov': 217.3, 'ir_sP2_640/ort': 298.3, 'ir_sP2_640/ov': 301.2, 'rgb_n960/ort': 109.6, 'rgb_n960/ov': 113.0, 'rgb_nP2_960/ort': 231.1, 'rgb_nP2_960/ov': 202.3, 'rgb_s960/ort': 313.3, 'rgb_s960/ov': 343.1, 'rgb_sP2_960/ort': 470.9, 'rgb_sP2_960/ov': 469.3, 'rgb_n1280/ort': 200.0, 'rgb_n1280/ov': 214.8, 'rgb_s1280/ort': 571.2, 'rgb_s1280/ov': 633.0, 'ir_n320/ort': 18.0, 'ir_n320/ov': 18.3, 'rgb_n320/ort': 14.5, 'rgb_n320/ov': 16.5, 'ir_v5s320/ort': 49.5, 'ir_v5s320/ov': 54.1, 'rgb_v5s320/ort': 39.4, 'rgb_v5s320/ov': 42.3}
+A round 2 {'ir_n640/ort': 46.7, 'ir_n640/ov': 42.1, 'ir_nP2_640/ort': 128.6, 'ir_nP2_640/ov': 71.7, 'ir_s640/ort': 190.5, 'ir_s640/ov': 214.2, 'ir_sP2_640/ort': 240.6, 'ir_sP2_640/ov': 287.6, 'rgb_n960/ort': 108.3, 'rgb_n960/ov': 116.2, 'rgb_nP2_960/ort': 214.6, 'rgb_nP2_960/ov': 186.3, 'rgb_s960/ort': 320.1, 'rgb_s960/ov': 341.7, 'rgb_sP2_960/ort': 487.2, 'rgb_sP2_960/ov': 295.2, 'rgb_n1280/ort': 142.0, 'rgb_n1280/ov': 126.2, 'rgb_s1280/ort': 543.1, 'rgb_s1280/ov': 615.8, 'ir_n320/ort': 12.4, 'ir_n320/ov': 18.1, 'rgb_n320/ort': 14.4, 'rgb_n320/ov': 14.0, 'ir_v5s320/ort': 33.5, 'ir_v5s320/ov': 52.9, 'rgb_v5s320/ort': 36.8, 'rgb_v5s320/ov': 28.0}
+Loading <TEMP>\cost_rev\s1280_544x960.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+Loading <TEMP>\cost_rev\ir_n640_512x640.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+Loading <TEMP>\cost_rev\ir_s640_512x640.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+Loading <TEMP>\cost_rev\n960_544x960.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+B round 0 {'thermal_n/ultra': 91.0, 'thermal_n/lean': 62.7, 'thermal_n/ov_ppp': 72.4, 'thermal_s/ultra': 221.2, 'thermal_s/lean': 195.7, 'thermal_s/ov_ppp': 210.3, 'rgb_n/ultra': 132.4, 'rgb_n/lean': 120.7, 'rgb_n/ov_ppp': 125.5, 'rgb_s/ultra': 337.6, 'rgb_s/lean': 324.2, 'rgb_s/ov_ppp': 350.9}
+B round 1 {'thermal_n/ultra': 102.1, 'thermal_n/lean': 78.4, 'thermal_n/ov_ppp': 70.3, 'thermal_s/ultra': 218.7, 'thermal_s/lean': 200.6, 'thermal_s/ov_ppp': 212.9, 'rgb_n/ultra': 129.3, 'rgb_n/lean': 119.1, 'rgb_n/ov_ppp': 114.0, 'rgb_s/ultra': 337.5, 'rgb_s/lean': 315.6, 'rgb_s/ov_ppp': 346.1}
+B round 2 {'thermal_n/ultra': 90.5, 'thermal_n/lean': 79.7, 'thermal_n/ov_ppp': 69.9, 'thermal_s/ultra': 219.2, 'thermal_s/lean': 198.0, 'thermal_s/ov_ppp': 210.1, 'rgb_n/ultra': 130.4, 'rgb_n/lean': 118.8, 'rgb_n/ov_ppp': 114.1, 'rgb_s/ultra': 289.7, 'rgb_s/lean': 316.6, 'rgb_s/ov_ppp': 346.2}
+Loading <TEMP>\cost_rev\ir_n640_512x640.onnx for ONNX Runtime inference...
+Loading <TEMP>\cost_rev\n960_544x960.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+C 0 n ultra {'thermal': {'wall_s': 9.84614049999982, 'median_ms': 149.2457000003924}, 'rgb': {'wall_s': 12.08474120000028, 'median_ms': 196.192900000824}, 'pairs_per_s_wall': 4.96, 'pairs_per_s_median': 5.1}
+C 0 n lean {'thermal': {'wall_s': 8.922448299999814, 'median_ms': 160.06209999977727}, 'rgb': {'wall_s': 10.065777699999671, 'median_ms': 173.0179500009399}, 'pairs_per_s_wall': 5.96, 'pairs_per_s_median': 5.78}
+C 0 n ov {'pairs_per_s_wall': 6.17}
+Loading <TEMP>\cost_rev\ir_s640_512x640.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+Loading <TEMP>\cost_rev\s1280_544x960.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+C 0 s ultra {'thermal': {'wall_s': 22.788946900000155, 'median_ms': 369.260449999274}, 'rgb': {'wall_s': 29.255250700000033, 'median_ms': 491.88430000049266}, 'pairs_per_s_wall': 2.05, 'pairs_per_s_median': 2.03}
+C 0 s lean {'thermal': {'wall_s': 15.577153400001407, 'median_ms': 256.0240499997235}, 'rgb': {'wall_s': 22.110128299998905, 'median_ms': 387.39335000082065}, 'pairs_per_s_wall': 2.71, 'pairs_per_s_median': 2.58}
+C 0 s ov {'pairs_per_s_wall': 2.05}
+Loading <TEMP>\cost_rev\ir_n640_512x640.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+Loading <TEMP>\cost_rev\n960_544x960.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+C 1 n ultra {'thermal': {'wall_s': 11.62823699999899, 'median_ms': 173.8157499994486}, 'rgb': {'wall_s': 13.678546600000118, 'median_ms': 207.71779999995488}, 'pairs_per_s_wall': 4.39, 'pairs_per_s_median': 4.81}
+C 1 n lean {'thermal': {'wall_s': 6.655078699999649, 'median_ms': 100.08025000024645}, 'rgb': {'wall_s': 9.333226800001285, 'median_ms': 143.18999999977677}, 'pairs_per_s_wall': 6.43, 'pairs_per_s_median': 6.98}
+C 1 n ov {'pairs_per_s_wall': 5.97}
+Loading <TEMP>\cost_rev\ir_s640_512x640.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+Loading <TEMP>\cost_rev\s1280_544x960.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+C 1 s ultra {'thermal': {'wall_s': 18.19967849999921, 'median_ms': 298.42515000018466}, 'rgb': {'wall_s': 24.63060089999999, 'median_ms': 427.84785000003467}, 'pairs_per_s_wall': 2.44, 'pairs_per_s_median': 2.34}
+C 1 s lean {'thermal': {'wall_s': 15.596503999999186, 'median_ms': 251.34460000026593}, 'rgb': {'wall_s': 21.66367700000046, 'median_ms': 386.73684999957914}, 'pairs_per_s_wall': 2.77, 'pairs_per_s_median': 2.59}
+C 1 s ov {'pairs_per_s_wall': 2.44}
+Loading <TEMP>\cost_rev\ir_n640_512x640.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+Loading <TEMP>\cost_rev\n960_544x960.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+C 2 n ultra {'thermal': {'wall_s': 9.64959970000018, 'median_ms': 144.55305000046792}, 'rgb': {'wall_s': 11.677230599998438, 'median_ms': 188.90420000025188}, 'pairs_per_s_wall': 5.14, 'pairs_per_s_median': 5.29}
+C 2 n lean {'thermal': {'wall_s': 8.936090900000636, 'median_ms': 156.4104999997653}, 'rgb': {'wall_s': 10.201367300000129, 'median_ms': 176.08045000088168}, 'pairs_per_s_wall': 5.88, 'pairs_per_s_median': 5.68}
+C 2 n ov {'pairs_per_s_wall': 6.0}
+Loading <TEMP>\cost_rev\ir_s640_512x640.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+Loading <TEMP>\cost_rev\s1280_544x960.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.31.0 with CPUExecutionProvider
+C 2 s ultra {'thermal': {'wall_s': 20.50229380000019, 'median_ms': 321.1206999994829}, 'rgb': {'wall_s': 26.227430000000822, 'median_ms': 415.86849999930564}, 'pairs_per_s_wall': 2.29, 'pairs_per_s_median': 2.4}
+C 2 s lean {'thermal': {'wall_s': 17.630597999999736, 'median_ms': 261.9638500000292}, 'rgb': {'wall_s': 23.238917000000583, 'median_ms': 398.00600000035047}, 'pairs_per_s_wall': 2.58, 'pairs_per_s_median': 2.51}
+C 2 s ov {'pairs_per_s_wall': 2.04}

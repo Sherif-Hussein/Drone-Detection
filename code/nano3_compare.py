@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Three-seed YOLO11-nano against the three YOLO11-small seeds of the main study, per camera (reviewer request).
+Three-seed YOLO11-nano against the three YOLO11-small seeds of the main study, per camera.
 The statistic is the difference of the three-seed means (seeds are not paired across architectures). Intervals:
 session-cluster bootstrap; p: exact session permutation test; equivalence at +-0.01 and +-0.02. Both checkpoint rules
 (best validation, last epoch) are reported, and small-drone AP50 (thermal <24/<32 px, RGB <48 px; sequence resampling).

@@ -1,7 +1,8 @@
 """Fig. (RQ6): AP50 against laptop CPU time for each detector variant, thermal and RGB panels.
 Error bars: 95% session-bootstrap interval of the difference to YOLO11-small, drawn around the variant's AP50.
 Reads ../data/{ir_small_trial,rgb_small_trial}/compare.json, ../data/runs/cost_bench_pc.jsonl, the CPU-trained nano
-(../data/cpu_trial/nano_vs_small.json) and the shared model (../data/jointpad_trial or ../data/joint_trial)."""
+(../data/cpu_trial/nano_vs_small.json) and the shared model (../data/jointpad_trial or ../data/joint_trial).
+Three-seed variants come from ../data/revision/rev_compare.json when it exists."""
 import json, os
 
 import matplotlib.pyplot as plt
@@ -13,6 +14,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "data")
 apply()
 cost = {r["tag"]: r for r in (json.loads(l) for l in open(os.path.join(DATA, "runs", "cost_bench_pc.jsonl")) if l.strip())}
+_cr = os.path.join(DATA, "revision", "cost_rev.json")  # one controlled session (code/cost_rev.py) supersedes cost_bench
+if os.path.exists(_cr):
+    for k, v in json.load(open(_cr))["A_network"].items():
+        tag, eng = k.split("/")
+        if eng == "ort" and tag in cost:
+            cost[tag]["cpu_forward_ms_median"] = v["median"]
 ms = lambda t: cost[t]["cpu_forward_ms_median"]
 jdir = "jointpad_trial" if os.path.exists(os.path.join(DATA, "jointpad_trial", "compare.json")) else "joint_trial"
 J = json.load(open(os.path.join(DATA, jdir, "compare.json")))["cameras"]
@@ -33,6 +40,21 @@ MK = {"n": "o", "s": "s", "nP": "^", "sP": "v", "nH": "D", "sH": "P", "cpu": "o"
 N3 = json.load(open(os.path.join(DATA, "nano3_trial", "compare.json")))
 LC = json.load(open(os.path.join(DATA, "lowres_trial", "compare.json")))
 LR = json.load(open(os.path.join(DATA, "lowres_trial", "lowres_trial.json")))
+_rc = os.path.join(DATA, "revision", "rev_compare.json")  # three-seed variants (code/rev_compare.py), best-validation checkpoints
+RC = json.load(open(_rc)) if os.path.exists(_rc) else {}
+RCKEY = {("IR", "nL"): "IR:ir_n320", ("IR", "vL"): "IR:ir_v5s320", ("RGB", "nL"): "RGB:rgb_n320", ("RGB", "vL"): "RGB:rgb_v5s320",
+         ("IR", "ir_nP2_640"): "IR:ir_nP2_640", ("IR", "ir_sP2_640"): "IR:ir_sP2_640", ("RGB", "n1280"): "RGB:n1280",
+         ("RGB", "s1280"): "RGB:s1280", ("RGB", "nP2_960"): "RGB:nP2_960", ("RGB", "sP2_960"): "RGB:sP2_960",
+         ("IR", "shared"): "IR:jointpad_n960", ("RGB", "shared"): "RGB:jointpad_n960"}
+
+
+def tri(cam, key):
+    """Three-seed mean AP50 and the 95% interval of its difference to YOLO11-small, drawn around the mean."""
+    e = RC.get(RCKEY.get((cam, key), ""), {}).get("best", {})
+    if "ap50" not in e:
+        return None
+    ap, b = e["ap50_mean"], e["vs_small3"]
+    return ap, (ap - b["diff"] + b["ci95"][0], ap - b["diff"] + b["ci95"][1])
 
 
 def points(cam):
@@ -54,17 +76,32 @@ def points(cam):
            ("YOLO11n, 3 seeds", "n3", nano_ms, ap3, (ap3 - L3["diff"] + L3["ci95"][0], ap3 - L3["diff"] + L3["ci95"][1]))]
     pre = "ir" if cam == "IR" else "rgb"; refk = "ir_s640" if cam == "IR" else "rgb_s960"
     for lab, mk, k in (("YOLO11n, 320 px", "nL", f"{pre}_n320"), ("YOLOv5s, 320 px", "vL", f"{pre}_v5s320")):
-        b = LC[f"{k} vs {refk}"]; ap = LR[k]["metrics"]["AP50"]
-        pts.append((lab, mk, ms(f"{pre}_n320" if mk == "nL" else f"{pre}_v5s320"), ap,
-                    (ap - b["diff"] + b["ci95_boot"][0], ap - b["diff"] + b["ci95_boot"][1])))
+        t = tri(cam, mk)
+        if t:
+            ap, ci = t
+        else:
+            b = LC[f"{k} vs {refk}"]; ap = LR[k]["metrics"]["AP50"]; ci = (ap - b["diff"] + b["ci95_boot"][0], ap - b["diff"] + b["ci95_boot"][1])
+        pts.append((lab, mk, ms(f"{pre}_n320" if mk == "nL" else f"{pre}_v5s320"), ap, ci))
     for lab, mk, key, ctag in rows:
-        b = V[key]["d_AP50_vs_ref_seed0"]; ap = V[key]["metrics"]["AP50"]
-        pts.append((lab, mk, ms(ctag), ap, (ap - b["diff"] + b["ci95"][0], ap - b["diff"] + b["ci95"][1])))
+        t = tri(cam, key)
+        if t:
+            ap, ci = t
+        else:
+            b = V[key]["d_AP50_vs_ref_seed0"]; ap = V[key]["metrics"]["AP50"]; ci = (ap - b["diff"] + b["ci95"][0], ap - b["diff"] + b["ci95"][1])
+        pts.append((lab, mk, ms(ctag), ap, ci))
     if cam == "IR":
-        b = NV["nano_minus_small_seed0"]; ap = NV["nano"]["AP50"]
+        Q6 = os.path.join(DATA, "revision", "q6_compare.json")
+        if os.path.exists(Q6):  # three CPU-trained seeds against the three YOLO11-small seeds
+            q = json.load(open(Q6))["summary"]; b = q["cpu_vs_small3"]; ap = q["cpu"]["AP50"][0]
+        else:
+            b = NV["nano_minus_small_seed0"]; ap = NV["nano"]["AP50"]
         pts.append(("YOLO11n, CPU-trained", "cpu", nano_ms * 1.07, ap, (ap - b["diff"] + b["ci95"][0], ap - b["diff"] + b["ci95"][1])))
-    j = J[cam]; b = j["vs_small_seed0"]; ap = j["metrics"]["AP50"]
-    pts.append(("Shared YOLO11n", "shared", nano_ms * 0.93, ap, (ap - b["diff"] + b["ci95"][0], ap - b["diff"] + b["ci95"][1])))
+    t = tri(cam, "shared")
+    if t:
+        ap, ci = t
+    else:
+        j = J[cam]; b = j["vs_small_seed0"]; ap = j["metrics"]["AP50"]; ci = (ap - b["diff"] + b["ci95"][0], ap - b["diff"] + b["ci95"][1])
+    pts.append(("Shared YOLO11n", "shared", nano_ms * 0.93, ap, ci))
     return ref_ap, pts
 
 
@@ -101,6 +138,6 @@ hs = [Line2D([], [], marker=m, ls="none", ms=sz, mfc=GREY_D if f else "white", m
 fig.legend(handles=hs, loc="lower center", ncol=5, frameon=False, fontsize=6, bbox_to_anchor=(0.5, -0.13), handletextpad=0.3,
            columnspacing=1.2)
 fig.tight_layout(w_pad=2.0)
-out = os.path.join(HERE, "..", "submission_ijira_short", "figures", "fig_pareto")
+out = os.path.join(HERE, "..", "Fusion of unaligned thermal and visible cameras for drone detection", "figures", "fig_pareto")
 fig.savefig(out + ".pdf", bbox_inches="tight", pad_inches=0.03); fig.savefig(out + ".png", dpi=300, bbox_inches="tight", pad_inches=0.03)
 print("saved", out, "shared from", jdir)

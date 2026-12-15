@@ -1,0 +1,16 @@
+IR  YOLO11-nano + P2         best AP50 0.892±0.003 [0.889, 0.892, 0.895] vs small +0.010 [+0.001,+0.020] p 0.039 | vs nano +0.016 [+0.003,+0.036] p 0.020 | s0 retrain 0.888
+IR  YOLO11-nano + P2         last AP50 0.891±0.003 [0.888, 0.891, 0.894] vs small +0.009 [+0.001,+0.020] p 0.139 | vs nano +0.009 [+0.000,+0.021] p 0.178
+IR  YOLO11-small + P2        best AP50 0.882±0.011 [0.871, 0.882, 0.893] vs small +0.000 [-0.005,+0.003] p 0.973 | s0 retrain 0.885
+IR  YOLO11-small + P2        last AP50 0.886±0.005 [0.89, 0.881, 0.886] vs small +0.004 [-0.001,+0.009] p 0.043
+IR  YOLO11-nano, 320 px      best AP50 0.875±0.007 [0.877, 0.868, 0.881] vs small -0.007 [-0.036,+0.013] p 0.812 | vs nano -0.001 [-0.033,+0.027] p 0.977 | s0 retrain 0.878
+IR  YOLO11-nano, 320 px      last AP50 0.881±0.006 [0.882, 0.875, 0.886] vs small -0.001 [-0.028,+0.015] p 0.988 | vs nano -0.001 [-0.028,+0.017] p 0.969 | s0 retrain 0.878
+IR  YOLOv5s, 320 px          best AP50 0.881±0.002 [0.879, 0.882, 0.882] vs small -0.001 [-0.023,+0.016] p 0.973 | s0 retrain 0.870
+IR  YOLOv5s, 320 px          last AP50 0.883±0.005 [0.88, 0.881, 0.888] vs small +0.001 [-0.019,+0.017] p 0.898 | s0 retrain 0.871
+IR  Shared nano, enlarged    best AP50 0.878±0.004 [0.875, 0.883, 0.876] vs small -0.003 [-0.038,+0.022] p 0.883 | vs nano +0.003 [-0.035,+0.037] p 0.984 | s0 retrain 0.879
+IR  Shared nano, enlarged    last AP50 0.880±0.003 [0.879, 0.883, 0.876] vs small -0.002 [-0.041,+0.025] p 0.885 | vs nano -0.003 [-0.042,+0.027] p 0.881
+IR  Shared nano, native      best AP50 0.867±0.011 [0.863, 0.859, 0.879] vs small -0.015 [-0.045,+0.003] p 0.213 | vs nano -0.009 [-0.038,+0.010] p 0.807 | s0 retrain 0.849
+IR  Shared nano, native      last AP50 0.864±0.016 [0.848, 0.867, 0.879] vs small -0.017 [-0.049,+0.001] p 0.090 | vs nano -0.018 [-0.049,-0.001] p 0.033
+RGB Shared nano, enlarged    best AP50 0.945±0.001 [0.943, 0.945, 0.945] vs small +0.020 [+0.001,+0.050] p 0.137 | vs nano +0.016 [-0.003,+0.044] p 0.395 | s0 retrain 0.953
+RGB Shared nano, enlarged    last AP50 0.948±0.004 [0.953, 0.945, 0.945] vs small +0.023 [+0.002,+0.054] p 0.059 | vs nano +0.022 [-0.002,+0.050] p 0.174
+RGB Shared nano, native      best AP50 0.938±0.004 [0.943, 0.936, 0.935] vs small +0.013 [-0.003,+0.041] p 0.357 | vs nano +0.010 [-0.007,+0.035] p 0.473 | s0 retrain 0.944
+RGB Shared nano, native      last AP50 0.941±0.005 [0.944, 0.943, 0.936] vs small +0.016 [-0.004,+0.046] p 0.230 | vs nano +0.015 [-0.009,+0.043] p 0.438

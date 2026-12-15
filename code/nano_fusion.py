@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-End-to-end evaluation of the recommended lightweight station (reviewer request): a YOLO11-nano thermal detector and a
+End-to-end evaluation of the recommended lightweight station: a YOLO11-nano thermal detector and a
 YOLO11-nano RGB detector (three seeds each), maps self-calibrated from the nano detections themselves, and anchored
 late fusion with calibration and settings tuned by leave-one-session-out cross-validation, exactly as for the
 YOLO11-small pair (loso_cv.py). Also: the fixed configuration of the reference design (WBF, tau=2, gamma=0.25), the

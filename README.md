@@ -14,6 +14,7 @@ The study asks two questions. Does combining a thermal camera and a visible (RGB
 | `kaggle_kernels/` | Scripts that build the Kaggle notebooks used for data preparation and GPU training |
 | `figures_code/` | Scripts that draw the figures of the paper and the supplement |
 | `results/` | Result files: metrics (JSON), saved test detections (pickle), training curves, permutation tests, laptop cost measurements and logs |
+| `results/revision/` | Results of the additional analyses: three-seed detector variants, CPU-only against GPU training, the map stress test, the controlled CPU timing session, feature maps, gradient agreement and AdaBN of the shared detector, and the seed-and-session bootstrap |
 
 The datasets, the trained weights and the manuscript are not included.
 
@@ -40,6 +41,23 @@ python code/cost_bench.py --cfg yolo11n.yaml --shape 512 640 --tag ir_n640 --out
 ```
 
 4. Draw the figures with the scripts in `figures_code/`.
+
+## Additional analyses
+
+These scripts produced the files in `results/revision/`. Training ran in Kaggle notebooks built by `kaggle_kernels/build_rev_kernels.py` (`code/rev_seeds.py` on GPUs, `code/cpu_trial.py` in CPU-only sessions); everything else runs on a CPU.
+
+| Script | Analysis |
+|---|---|
+| `code/rev_compare.py`, `code/rev_tiny.py` | Three-seed detector variants (extra stride-4 head, 1280- and 320-pixel inputs, shared detector) against YOLO11-small; small-drone AP per seed |
+| `code/seed_session_bootstrap.py` | Two-level bootstrap that resamples test sessions and, for each detector, its seeds |
+| `code/epoch_eval.py`, `code/q6_compare.py`, `code/cpu_accuracy_check.py` | Test AP of every per-epoch checkpoint; CPU-only against GPU training; same weights scored on CPU and GPU |
+| `code/stress_bounds.py` | Map stress test: horizontal and vertical offsets and scale errors added to every cross-camera map |
+| `code/cost_rev.py`, `code/latency_rev.py` | CPU time and memory of networks and end-to-end pipelines (Ultralytics, lean ONNX Runtime, OpenVINO), measured in one session |
+| `code/feature_maps.py`, `code/shared_analysis.py`, `code/q4_summary.py` | Shared detector: target contrast in the stride-8 features, gradient agreement between the cameras during training, AdaBN |
+| `figures_code/fig_stress_bounds.py`, `fig_feature_maps.py`, `fig_cpu_gpu_training.py` | Figures of these analyses |
+| `code/paper_build/` | Scripts that write the LaTeX number macros and supplementary tables of the manuscript (they expect the manuscript folder, which is not included) |
+
+Trained weights are not included.
 
 ## Citation
 

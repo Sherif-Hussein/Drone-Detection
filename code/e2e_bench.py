@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-End-to-end CPU cost on this laptop (reviewer request), with trained single-class weights and ONNX Runtime through the
+End-to-end CPU cost on this laptop, with trained single-class weights and ONNX Runtime through the
 Ultralytics predictor (letterboxing, inference and duplicate removal included), on real Anti-UAV300 test frames.
 
   single : one detector, one stream, batch 1 -> median end-to-end ms per frame

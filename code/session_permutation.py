@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Few-cluster robustness of the session-level inference (reviewer request).
+Few-cluster robustness of the session-level inference.
 
 1. Exact session permutation test: under the null of no difference between two methods, the method labels are
    exchangeable within each recording session, so all 2^S label swaps (S = 10 test sessions, 1,024 patterns) give the
