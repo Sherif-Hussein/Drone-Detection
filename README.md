@@ -61,7 +61,7 @@ Trained weights are not included.
 
 ## Citation
 
-If you use this code or these results, please cite the paper above (full reference to be added on publication); GitHub's "Cite this repository" button gives the details from `CITATION.cff`. A Zenodo DOI for this repository will be added before publication.
+If you use this code or these results, please cite the paper above (full reference to be added on publication); GitHub's "Cite this repository" button gives the details from `CITATION.cff`.
 
 ## License
 
