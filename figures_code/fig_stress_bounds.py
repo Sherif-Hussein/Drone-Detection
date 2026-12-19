@@ -1,4 +1,4 @@
-"""Robustness boundaries of anchored late fusion against cross-camera map errors (main-text figure)."""
+"""Robustness boundaries of anchored late fusion against cross-camera map errors (Fig. 4)."""
 import json, os, sys
 
 import numpy as np

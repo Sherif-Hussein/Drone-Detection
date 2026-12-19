@@ -1,4 +1,5 @@
-"""Figure: Halmstad dataset audit (all panels computed from the 650 label files)."""
+"""Halmstad dataset audit: Fig. 2 (fig_halmstad_compact) and Supplementary Fig. S4b-e (fig_halmstad_audit).
+All panels are computed from the 650 label files."""
 import json, os, glob
 import numpy as np, pandas as pd
 import matplotlib

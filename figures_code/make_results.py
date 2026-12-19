@@ -1,4 +1,5 @@
-"""Build Fig. 4 (Halmstad), Fig. 5 (Anti-UAV300 fusion), Table 3 and numbers.tex from result JSONs.
+"""Build early-draft overview figures (fig4_halmstad, fig5_antiuav; not in the final paper), a results table and
+numbers.tex from result JSONs. The figures of the paper are drawn by the fig_*.py scripts (see the README).
 
 Sources, in order of preference:
   ../data/results_halmstad.json   (Kaggle GPU run: yolo11s, 40 epochs, 3 seeds)

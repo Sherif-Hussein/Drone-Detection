@@ -1,4 +1,4 @@
-"""Fig. 4: Halmstad single-sensor results with leakage control, from results_halmstad.json."""
+"""Supplementary Fig. S5: Halmstad single-sensor results with leakage control, from results_halmstad.json."""
 import json, os, sys
 import numpy as np
 import matplotlib

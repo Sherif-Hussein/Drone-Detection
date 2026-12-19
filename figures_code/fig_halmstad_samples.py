@@ -1,4 +1,4 @@
-"""Sample frames from the Halmstad dataset with ground-truth boxes and 4x zoom insets (Fig. 3 top)."""
+"""Sample frames from the Halmstad dataset with ground-truth boxes and 4x zoom insets (Supplementary Fig. S4a)."""
 import os, sys
 import cv2
 import numpy as np

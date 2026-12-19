@@ -1,4 +1,4 @@
-"""Why the shared YOLO11n loses thermal accuracy (main-text figure).
+"""Why the shared YOLO11n loses thermal accuracy (Fig. 7).
 
 (a) One randomly chosen small thermal target from each of the three test sessions (fixed seed): thermal crop and the stride-8 (P3)
     activation energy of the separate thermal detector and of the two shared detectors, each normalised by its frame

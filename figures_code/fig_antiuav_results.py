@@ -1,4 +1,4 @@
-"""Fig. 5: where the cameras complement each other and what each fusion level makes of it (Anti-UAV300).
+"""Fig. 3: where the cameras complement each other and what each fusion level makes of it (Anti-UAV300).
 Panels: a complementarity, b fusion gain (session-cluster bootstrap), c localisation tolerance, d registration precision.
 Size and robustness panels are in Supplementary Fig. S3 (fig_supplementary.py)."""
 import glob, json, os, sys

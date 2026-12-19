@@ -1,4 +1,4 @@
-"""Fig. 3: Anti-UAV300 data - sample synchronised pairs and distributions (from prep gt.json/meta.json/maps)."""
+"""Supplementary Fig. S6: Anti-UAV300 data - sample synchronised pairs and distributions (from prep gt.json/meta.json/maps)."""
 import json, math, os, sys, zipfile
 import numpy as np
 import matplotlib

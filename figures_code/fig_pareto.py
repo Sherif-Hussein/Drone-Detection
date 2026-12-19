@@ -1,4 +1,4 @@
-"""Fig. (RQ6): AP50 against laptop CPU time for each detector variant, thermal and RGB panels.
+"""Fig. 5: AP50 against laptop CPU time for each detector variant, thermal and RGB panels.
 Error bars: 95% session-bootstrap interval of the difference to YOLO11-small, drawn around the variant's AP50.
 Reads ../data/{ir_small_trial,rgb_small_trial}/compare.json, ../data/runs/cost_bench_pc.jsonl, the CPU-trained nano
 (../data/cpu_trial/nano_vs_small.json) and the shared model (../data/jointpad_trial or ../data/joint_trial).

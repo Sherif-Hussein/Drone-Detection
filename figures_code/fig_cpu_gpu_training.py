@@ -1,4 +1,4 @@
-"""Convergence of the thermal YOLO11-nano trained on a CPU only and on a GPU (Supplementary Fig. S7).
+"""Convergence of the thermal YOLO11-nano trained on a CPU only and on a GPU (Fig. 6).
 
 (a) Test AP50 of every per-epoch checkpoint; (b) validation mAP50 per epoch (results.csv); (c) test AP50 against
 wall-clock training time. CPU: three Kaggle CPU runs (10-h budget, linear schedule). GPU: the same detector on one T4

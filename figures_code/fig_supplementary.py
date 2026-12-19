@@ -1,4 +1,5 @@
-"""Supplementary figures: training curves, calibration reliability, mapping stress test and mapping error."""
+"""Supplementary Figs. S1-S3: training curves (S1), calibration and cross-camera mapping (S2), and target size,
+operating point and degraded sensors (S3)."""
 import glob, io, json, os, sys
 import numpy as np
 import pandas as pd

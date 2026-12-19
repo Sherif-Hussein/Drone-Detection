@@ -42,6 +42,22 @@ python code/cost_bench.py --cfg yolo11n.yaml --shape 512 640 --tag ir_n640 --out
 
 4. Draw the figures with the scripts in `figures_code/`.
 
+## Figures of the paper
+
+| Figure | Script in `figures_code/` |
+|---|---|
+| Fig. 1 (study design) and Fig. 8 (reference design) | Drawn in LaTeX; not included |
+| Fig. 2: Halmstad audit and leakage experiment | `fig_dataset.py` |
+| Fig. 3: complementarity and fusion levels on Anti-UAV300 | `fig_antiuav_results.py` |
+| Fig. 4: robustness boundaries of anchored fusion (map stress test) | `fig_stress_bounds.py` |
+| Fig. 5: accuracy against laptop CPU time | `fig_pareto.py` |
+| Fig. 6: training on a CPU only or on a GPU | `fig_cpu_gpu_training.py` |
+| Fig. 7: why a detector shared by both cameras loses thermal accuracy | `fig_feature_maps.py` |
+| Supplementary Figs. S1-S3: training curves; calibration and mapping; target size, operating point and degraded sensors | `fig_supplementary.py` |
+| Supplementary Fig. S4: the Halmstad dataset | `fig_halmstad_samples.py` (a), `fig_dataset.py` (b-e) |
+| Supplementary Fig. S5: single-sensor detection on Halmstad | `fig_halmstad_results.py` |
+| Supplementary Fig. S6: the Anti-UAV300 data | `fig_antiuav_data.py` |
+
 ## Additional analyses
 
 These scripts produced the files in `results/revision/`. Training ran in Kaggle notebooks built by `kaggle_kernels/build_rev_kernels.py` (`code/rev_seeds.py` on GPUs, `code/cpu_trial.py` in CPU-only sessions); everything else runs on a CPU.
