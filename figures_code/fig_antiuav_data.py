@@ -1,4 +1,4 @@
-"""Supplementary Fig. S6: Anti-UAV300 data - sample synchronised pairs and distributions (from prep gt.json/meta.json/maps)."""
+"""Supplementary Fig. S6: Anti-UAV300 data - sample synchronized pairs and distributions (from prep gt.json/meta.json/maps)."""
 import json, math, os, sys, zipfile
 import numpy as np
 import matplotlib
@@ -66,7 +66,7 @@ if pairs:
             if r == 0:
                 ax.text(0.0, 1.04, titles[i], transform=ax.transAxes, ha="left", va="bottom", fontsize=6.2, color=INK2)
             if r == 0 and i == 0:
-                ax.text(0.0, 1.3, r"$\bf{a}$  Synchronised but unregistered IR/RGB pairs (ground truth; insets at native resolution)",
+                ax.text(0.0, 1.3, r"$\bf{a}$  Synchronized but unregistered IR/RGB pairs (ground truth; insets at native resolution)",
                         transform=ax.transAxes, ha="left", va="bottom", fontsize=7.5, color=INK)
     stats["samples"] = pairs
 
@@ -111,7 +111,7 @@ yl = ax.get_ylim()[1]
 ax.set_ylim(0, yl * 1.25)
 for x, t, h in ((25, "night", 1.22), (178, "day", 1.22)):
     ax.text(x, yl * h, t, ha="center", va="top", fontsize=5.6, color=INK2)
-ax.set_xlabel("Mean RGB grey level"); ax.set_ylabel("Frames")
+ax.set_xlabel("Mean RGB gray level"); ax.set_ylabel("Frames")
 panel(ax, "d" if pairs else "c", "Illumination")
 stats["light_share"] = {"night": float(np.mean(br < 50)), "dim": float(np.mean((br >= 50) & (br < 100))), "day": float(np.mean(br >= 100))}
 

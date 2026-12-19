@@ -1,5 +1,5 @@
 """Fig. 3: where the cameras complement each other and what each fusion level makes of it (Anti-UAV300).
-Panels: a complementarity, b fusion gain (session-cluster bootstrap), c localisation tolerance, d registration precision.
+Panels: a complementarity, b fusion gain (session-cluster bootstrap), c localization tolerance, d registration precision.
 Size and robustness panels are in Supplementary Fig. S3 (fig_supplementary.py)."""
 import glob, json, os, sys
 import numpy as np
@@ -74,7 +74,7 @@ ax.axvspan(-MARGIN, MARGIN, color=GREY, alpha=0.18, lw=0)
 for yi, (src, fr, k, lab) in zip(y, rows):
     b = (src[fr] if fr else src)[k]; lo, hi = b["ci95"]; d = b["diff"]
     null = lab.startswith("Null")
-    # colour = significance in the exact session permutation test (Holm within the image frame), not the bootstrap
+    # color = significance in the exact session permutation test (Holm within the image frame), not the bootstrap
     ph = PERM.get(fr, {}).get(k, {}).get("p_perm_holm", 1.0) if fr else 1.0
     col = INK2 if null else ((FUS_C if d > 0 else IR_C) if ph < 0.05 else GREY_D)
     if d < XL[0]:
@@ -92,7 +92,7 @@ ax.set_xlabel("ΔAP$_{50}$ vs single camera of the frame\n(95% session bootstrap
 ax.grid(axis="x", color="#e6e5e0", lw=0.5); ax.set_axisbelow(True)
 panel(ax, "b", "Fusion gain")
 
-# c  localisation tolerance
+# c  localization tolerance
 ax = fig.add_subplot(gs[1, 0])
 thr = [("AP10", 0.1), ("AP30", 0.3), ("AP50", 0.5), ("AP75", 0.75)]
 for n, col, mk, lab in (("IR only", IR_C, "o", "IR only"), ("RGB only (mapped)", VIS_C, "s", "RGB, mapped"),
@@ -102,7 +102,7 @@ for n, col, mk, lab in (("IR only", IR_C, "o", "IR only"), ("RGB only (mapped)",
         ax.plot([t for _, t in thr], [MI[n][k]["mean"] for k, _ in thr], color=col, marker=mk, ms=3.4, lw=1.3, label=lab)
 ax.set_xticks([0.1, 0.3, 0.5, 0.75]); ax.set_xlabel("IoU threshold"); ax.set_ylabel("AP (IR frame)"); ax.set_ylim(0, 1); ygrid(ax)
 ax.legend(fontsize=6.2, loc="lower left", handlelength=1.4, frameon=False)
-panel(ax, "c", "Localisation tolerance")
+panel(ax, "c", "Localization tolerance")
 
 # d  registration precision: realistic (scaled real residuals) and Gaussian error models, seeds pooled
 ax = fig.add_subplot(gs[1, 1])

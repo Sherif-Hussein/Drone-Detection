@@ -92,7 +92,7 @@ if data:
     for p_, c in zip(bp["boxes"], (GREY, FUS_C, GREY_D)):
         p_.set_facecolor(c); p_.set_alpha(0.6); p_.set_edgecolor(INK2)
     ax.set_xticks([1, 2, 3]); ax.set_xticklabels(["Global", "Self-cal.", "GT-fitted"])
-ax.set_yscale("log"); ax.set_ylabel("Median centre error per sequence (RGB px)"); ygrid(ax)
+ax.set_yscale("log"); ax.set_ylabel("Median center error per sequence (RGB px)"); ygrid(ax)
 panel(ax, "c", "Cross-camera mapping error")
 # d: share of frames that need exact registration (the rest keep the windowed map)
 ax = axs[3]
